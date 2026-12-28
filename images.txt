@@ -1,3 +1,2 @@
-joaquindlz/rpi-docker-wordpress
-registry.fit2cloud.com/halo/halo:2.19.3
+hslr/sun-panel:latest
 
